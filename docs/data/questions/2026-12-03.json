@@ -1,0 +1,222 @@
+[
+  {
+    "id": 1,
+    "clue": "Este/Esta elemento é um filme americano de comédia romântica adolescente de 2019, dirigido por Chris Nelson com o roteiro escrito por Steve Bloom e Randall Green. É baseado no romance Este/Esta elemento Stand-In de Steve Bloom, publicado pela Carolrohda Lab em outubro de 2017.",
+    "options": [
+      "The Perfect Date",
+      "Valantia hispida",
+      "Marechal",
+      "Le Feu follet"
+    ],
+    "correctAnswer": "The Perfect Date"
+  },
+  {
+    "id": 2,
+    "clue": "Este/Esta elemento foi um evento de artes marciais mistas produzido pelo Ultimate Fighting Championship que aconteceu em 26 de abril de 2025, no T-Mobile Center em Kansas City, Missouri, Estados Unidos.",
+    "options": [
+      "Pelourinho da Ega",
+      "Condado de Sabine",
+      "Valantia hispida",
+      "UFC on ESPN: Machado Garry vs. Prates"
+    ],
+    "correctAnswer": "UFC on ESPN: Machado Garry vs. Prates"
+  },
+  {
+    "id": 3,
+    "clue": "Este/Esta elemento é uma comuna francesa na região administrativa de Grande Leste, no departamento Baixo Reno.",
+    "options": [
+      "Agrilus brydli",
+      "Huérfanas",
+      "Crœttwiller",
+      "Teste de permutação"
+    ],
+    "correctAnswer": "Crœttwiller"
+  },
+  {
+    "id": 4,
+    "clue": "A Este/Esta elemento é uma espécie de salamandra da família Plethodontidae, endêmica do leste dos Estados Unidos. Sua pele é laranja/vermelha com manchas pretas aleatórias. Seus habitats são florestas temperadas, pequenos riachos, lagoas, florestas, arbustos temperados, rios, rios intermitentes, água doce, nascentes.",
+    "options": [
+      "Salamandra-vermelha",
+      "NGC 2320",
+      "Geraise",
+      "NGC 1313"
+    ],
+    "correctAnswer": "Salamandra-vermelha"
+  },
+  {
+    "id": 5,
+    "clue": "Este/Esta elemento é um município brasileiro do estado de Mato Grosso do Sul, na Região Centro-Oeste do Brasil. Integra a região imediata e a região intermediária de Dourados, segundo a divisão regional do Instituto Brasileiro de Geografia e Estatística (IBGE).",
+    "options": [
+      "Hiram Lodge",
+      "Vicentina",
+      "Museu Arqueológico do Rio Grande do Sul",
+      "Steffi Graf"
+    ],
+    "correctAnswer": "Vicentina"
+  },
+  {
+    "id": 6,
+    "clue": "Este/Esta elemento é uma galáxia espiral na direção da constelação de Reticulum. O objeto foi descoberto pelo astrônomo James Dunlop em 1826, usando um telescópio refletor com abertura de 9 polegadas.",
+    "options": [
+      "UFC on ESPN: Machado Garry vs. Prates",
+      "Salamandra-vermelha",
+      "NGC 1313",
+      "Pelourinho da Ega"
+    ],
+    "correctAnswer": "NGC 1313"
+  },
+  {
+    "id": 7,
+    "clue": "Este/Esta elemento é uma comuna francesa na região administrativa de Auvérnia-Ródano-Alpes, no departamento de Ain.",
+    "options": [
+      "Vicentina",
+      "Martignat",
+      "Paderne (Melgaço)",
+      "Valantia hispida"
+    ],
+    "correctAnswer": "Martignat"
+  },
+  {
+    "id": 8,
+    "clue": "O Este/Esta elemento situa-se na freguesia de Ega, no Município de Condeixa-a-Nova, Distrito de Coimbra, em Portugal.",
+    "options": [
+      "Marechal",
+      "NGC 5959",
+      "Formica connecticutensis",
+      "Pelourinho da Ega"
+    ],
+    "correctAnswer": "Pelourinho da Ega"
+  },
+  {
+    "id": 9,
+    "clue": "Este/Esta elemento é uma vila localizada no município de Vinica, na República da Macedônia do Norte.",
+    "options": [
+      "Martignat",
+      "Gradec (Vinica)",
+      "NGC 5959",
+      "Teste de permutação"
+    ],
+    "correctAnswer": "Gradec (Vinica)"
+  },
+  {
+    "id": 10,
+    "clue": "Stefanie Maria Graf é uma ex-tenista da Alemanha radicada nos Estados Unidos. Filha de Peter Graf, é considerada uma das melhores tenistas da história, tendo conquistado 22 títulos de Grand Slam e a medalha de ouro nos Jogos Olímpicos de Verão de 1988 de Seul.",
+    "options": [
+      "Oxymeris dillwynii",
+      "Steffi Graf",
+      "Suábia",
+      "Emmanuel Macron"
+    ],
+    "correctAnswer": "Steffi Graf"
+  },
+  {
+    "id": 11,
+    "clue": "Este/Esta elemento é uma espécie de gastrópode do gênero Este/Esta elemento, pertencente a família Mangeliidae.",
+    "options": [
+      "Oenopota obliqua",
+      "Agrilus brydli",
+      "Formica connecticutensis",
+      "Emmanuel Macron"
+    ],
+    "correctAnswer": "Oenopota obliqua"
+  },
+  {
+    "id": 12,
+    "clue": "O Este/Esta elemento é um dos 254 condados do estado americano do Texas. A sede do Este/Esta elemento é Hemphill, e sua maior cidade é Hemphill.",
+    "options": [
+      "NGC 3138",
+      "Oxymeris dillwynii",
+      "Cheviré-le-Rouge",
+      "Condado de Sabine"
+    ],
+    "correctAnswer": "Condado de Sabine"
+  },
+  {
+    "id": 13,
+    "clue": "Este/Esta elemento Jean-Michel Frédéric Macron é um político, funcionário público e banqueiro francês, atual presidente do seu país.",
+    "options": [
+      "Emmanuel Macron",
+      "NGC 3138",
+      "The Perfect Date",
+      "Martignat"
+    ],
+    "correctAnswer": "Emmanuel Macron"
+  },
+  {
+    "id": 14,
+    "clue": "Este/Esta elemento é uma espécie de gastrópode do gênero Este/Esta elemento, pertencente a família Terebridae.",
+    "options": [
+      "Formica connecticutensis",
+      "Teste de permutação",
+      "Oxymeris dillwynii",
+      "Salamandra-vermelha"
+    ],
+    "correctAnswer": "Oxymeris dillwynii"
+  },
+  {
+    "id": 15,
+    "clue": "Este/Esta elemento é um filme ítalo-francês de 1963, do gênero drama, dirigido e roteirizado por Louis Malle.",
+    "options": [
+      "Le Feu follet",
+      "Oenopota obliqua",
+      "Paderne (Melgaço)",
+      "Cheviré-le-Rouge"
+    ],
+    "correctAnswer": "Le Feu follet"
+  },
+  {
+    "id": 16,
+    "clue": "A Este/Esta elemento é uma região cultural, histórica e linguística do sudoeste da Alemanha. Seu nome deriva do Ducado da Este/Esta elemento (915–1313), um dos ducados raízes que configuravam o território da Alemannia, cujos habitantes eram indiscriminadamente chamados alemanni ou suebi.",
+    "options": [
+      "Suábia",
+      "NGC 3138",
+      "Steffi Graf",
+      "Pelourinho da Ega"
+    ],
+    "correctAnswer": "Suábia"
+  },
+  {
+    "id": 17,
+    "clue": "Este/Esta elemento é uma galáxia elíptica (E) localizada na direcção da constelação de Lynx. Possui uma declinação de +50° 34' 51\" e uma ascensão recta de 7 horas, 05 minutos e 41,9 segundos.",
+    "options": [
+      "NGC 2320",
+      "Teste de permutação",
+      "Oxymeris dillwynii",
+      "Gradec (Vinica)"
+    ],
+    "correctAnswer": "NGC 2320"
+  },
+  {
+    "id": 18,
+    "clue": "Este/Esta elemento é uma galáxia espiral (Sbc) localizada na direcção da constelação de Hydra. Possui uma declinação de -11° 57' 26\" e uma ascensão recta de 10 horas, 09 minutos e 16,6 segundos.",
+    "options": [
+      "Virgínia Leone Bicudo",
+      "Le Feu follet",
+      "UFC on ESPN: Machado Garry vs. Prates",
+      "NGC 3138"
+    ],
+    "correctAnswer": "NGC 3138"
+  },
+  {
+    "id": 19,
+    "clue": "Este/Esta elemento é uma galáxia elíptica (E) localizada na direcção da constelação de Libra. Possui uma declinação de -16° 35' 46\" e uma ascensão recta de 15 horas, 37 minutos e 22,3 segundos.",
+    "options": [
+      "Vicentina",
+      "Emmanuel Macron",
+      "NGC 5959",
+      "Paderne (Melgaço)"
+    ],
+    "correctAnswer": "NGC 5959"
+  },
+  {
+    "id": 20,
+    "clue": "Este/Esta elemento é uma comuna italiana da região do Piemonte, província de Cuneo, com cerca de 7.007 habitantes. Estende-se por uma área de 58 km², tendo uma densidade populacional de 121 hab/km².",
+    "options": [
+      "Dronero",
+      "Huérfanas",
+      "NGC 5959",
+      "NGC 1313"
+    ],
+    "correctAnswer": "Dronero"
+  }
+]
