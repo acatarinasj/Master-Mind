@@ -1,0 +1,222 @@
+[
+  {
+    "id": 1,
+    "clue": "Este/Esta elemento é uma cidade localizada no estado norte-americano de Oklahoma, no Condado de Canadian.",
+    "options": [
+      "Yukon (Oklahoma)",
+      "Heinrich Reuss",
+      "Call Me Maybe",
+      "Samy Dana"
+    ],
+    "correctAnswer": "Yukon (Oklahoma)"
+  },
+  {
+    "id": 2,
+    "clue": "Este/Esta elemento foi um orientalista e acadêmico alemão, sendo originalmente um pupilo de Heinrich Ewald. Ele é um dos fundadores do campo dos estudos corânicos. Seus estudos abrangeram o Antigo Testamento, línguas semíticas e árabe, e literatura persa e siríaca.",
+    "options": [
+      "Theodor Nöldeke",
+      "Dracula cochliops",
+      "Estação Prospekt Mira (linha Kalujsko-Rijskaia)",
+      "Call Me Maybe"
+    ],
+    "correctAnswer": "Theodor Nöldeke"
+  },
+  {
+    "id": 3,
+    "clue": "Este/Esta elemento foi uma virgem mártir cristã do século III, festejada no dia 11 de agosto, juntamente com São Tibúrcio.",
+    "options": [
+      "Grezzana",
+      "Susana de Roma",
+      "Theodor Nöldeke",
+      "Murowana Goślina"
+    ],
+    "correctAnswer": "Susana de Roma"
+  },
+  {
+    "id": 4,
+    "clue": "Este/Esta elemento é um treinador e ex-futebolista turco que atuava como lateral-esquerdo. Atualmente está sem clube.",
+    "options": [
+      "Recopa Sul-Americana de 2027",
+      "Ümit Özat",
+      "Grezzana",
+      "Theodor Nöldeke"
+    ],
+    "correctAnswer": "Ümit Özat"
+  },
+  {
+    "id": 5,
+    "clue": "Este/Esta elemento Victoria Borghetti Barros é uma empresária e política brasileira. Filiada ao Progressistas (PP), atualmente é deputada estadual pelo Paraná e 2ª Secretária da Assembleia Legislativa do Estado do Paraná.",
+    "options": [
+      "Cicada 3301",
+      "Maria Victoria Barros",
+      "Vizinha Faladeira",
+      "Theodor Nöldeke"
+    ],
+    "correctAnswer": "Maria Victoria Barros"
+  },
+  {
+    "id": 6,
+    "clue": "O Este/Esta elemento, em turco: Erciyes Dağı, é um estratovulcão inativo da Turquia, situado na Anatólia Central, na província de Kayseri, a 25 km a sul da cidade de Kayseri.",
+    "options": [
+      "Arnaldo Olinto Bastos",
+      "Monte Argeu",
+      "Vernaya fulva",
+      "Barra de Santa Rosa"
+    ],
+    "correctAnswer": "Monte Argeu"
+  },
+  {
+    "id": 7,
+    "clue": "Antonio Adolpho Este/Esta elemento ou Este/Esta elemento é biomédico, deputado federal e também foi deputado estadual e vice-prefeito de São Carlos no estado de São Paulo.",
+    "options": [
+      "A Ascensão do Dragão",
+      "Murowana Goślina",
+      "Lobbe Neto",
+      "Yukon (Oklahoma)"
+    ],
+    "correctAnswer": "Lobbe Neto"
+  },
+  {
+    "id": 8,
+    "clue": "Este/Esta elemento é um município brasileiro no estado da Paraíba, localizado na Região Geográfica Imediata de Cuité-Nova Floresta. De acordo com o IBGE, no ano de 2020 sua população foi estimada em 15.490 habitantes. Área territorial de 825 km².",
+    "options": [
+      "Linha do Algarve",
+      "Recopa Sul-Americana de 2027",
+      "Barra de Santa Rosa",
+      "Automeris harriamazonica"
+    ],
+    "correctAnswer": "Barra de Santa Rosa"
+  },
+  {
+    "id": 9,
+    "clue": "O Este/Esta elemento é um cartucho de fogo central para rifle, quase uma cópia direta de um cartucho wildcat desenvolvido por volta de 1958, conhecido como \"7mm/308\". Como esses nomes sugerem, é um cartucho .308 Winchester com o \"pescoço\" reduzido para aceitar balas de 7 mm (.",
+    "options": [
+      "Heinrich Reuss",
+      "Vernaya fulva",
+      "Cryptanthus maritimus",
+      "7mm-08 Remington"
+    ],
+    "correctAnswer": "7mm-08 Remington"
+  },
+  {
+    "id": 10,
+    "clue": "Este/Esta elemento Katrin Gemmell é uma atriz britânica. Ela iniciou sua carreira na década de 1990, estrelando filmes como Fever Pitch (1997) e Macbeth (1998), ganhando destaque também em séries de televisão como EastEnders, Casualty e Penny Dreadful.",
+    "options": [
+      "Ruth Gemmell",
+      "Monte Argeu",
+      "Dracula cochliops",
+      "Vernaya fulva"
+    ],
+    "correctAnswer": "Ruth Gemmell"
+  },
+  {
+    "id": 11,
+    "clue": "Natureza Morta com Vaso de Gengibre I é uma pintura a óleo sobre tela realizada pelo artista holandês Piet Mondrian em 1911. Neste trabalho, Mondrian é influenciado pelo estilo avant-garde de Paul Cézanne ao dividir os elementos da composição em cores facetadas, e ao as pinceladas para além dos limites dos objectos.",
+    "options": [
+      "Vernaya fulva",
+      "Natureza-morta com Vaso de Gengibre I",
+      "Murowana Goślina",
+      "Stigmatochromis"
+    ],
+    "correctAnswer": "Natureza-morta com Vaso de Gengibre I"
+  },
+  {
+    "id": 12,
+    "clue": "Este/Esta elemento é um nome dado a uma organização enigmática que, em seis ocasiões, postou um conjunto de quebra-cabeças e jogos de realidade alternativa complexos para possivelmente recrutar decifradores de códigos do público.",
+    "options": [
+      "Linha do Algarve",
+      "Cicada 3301",
+      "Dracula cochliops",
+      "Heinrich Reuss"
+    ],
+    "correctAnswer": "Cicada 3301"
+  },
+  {
+    "id": 13,
+    "clue": "Este/Esta elemento é uma comuna romena localizada no distrito de Caraș-Severin, na região de Banato. A comuna possui uma área de 78.20 km² e sua população era de 1347 habitantes segundo o censo de 2007.",
+    "options": [
+      "7mm-08 Remington",
+      "Ezeriș",
+      "Stigmatochromis",
+      "Maria Victoria Barros"
+    ],
+    "correctAnswer": "Ezeriș"
+  },
+  {
+    "id": 14,
+    "clue": "Roman Macek é um ex-lutador profissional e ex-jogador de futebol americano. Ele é mais conhecido por sua passagem pela WWE, onde se apresentou sob o nome de ringue Este/Esta elemento.",
+    "options": [
+      "Maria Victoria Barros",
+      "Luca Crusifino",
+      "Theodor Nöldeke",
+      "Natureza-morta com Vaso de Gengibre I"
+    ],
+    "correctAnswer": "Luca Crusifino"
+  },
+  {
+    "id": 15,
+    "clue": "Este/Esta elemento é uma produtora executiva e roteirista americana, conhecida por seu trabalho nos filmes da franquia Pânico e da série de televisão Kyle XY. Ela co-criou a série de televisão The Vampire Diaries da The CW, ao lado de Kevin Williamson.",
+    "options": [
+      "Monte Argeu",
+      "Arnaldo Olinto Bastos",
+      "Julie Plec",
+      "Automeris harriamazonica"
+    ],
+    "correctAnswer": "Julie Plec"
+  },
+  {
+    "id": 16,
+    "clue": "Associação Recreativista Escola de Samba Este/Esta elemento, fundada a 10 de dezembro de 1932, por David da Silva Neves e Herminia Monteiro, é uma escola de samba da cidade do Rio de Janeiro, que esta sediada no bairro do Santo Cristo na zona portuária.",
+    "options": [
+      "Cryptanthus maritimus",
+      "Theodor Nöldeke",
+      "Vizinha Faladeira",
+      "Stigmatochromis"
+    ],
+    "correctAnswer": "Vizinha Faladeira"
+  },
+  {
+    "id": 17,
+    "clue": "A Este/Esta elemento, oficialmente CONMEBOL Este/Esta elemento 2027, será a 34.ª edição deste torneio, previsto para os dias 14 e 27 de fevereiro.",
+    "options": [
+      "Vizinha Faladeira",
+      "Yukon (Oklahoma)",
+      "Luca Crusifino",
+      "Recopa Sul-Americana de 2027"
+    ],
+    "correctAnswer": "Recopa Sul-Americana de 2027"
+  },
+  {
+    "id": 18,
+    "clue": "Este/Esta elemento é um seriado estadunidense de 1943, produzido pela Republic Pictures em 12 capítulos. Foi o trigésimo primeiro seriado da Republic, e apresentava um herói mascarado, Masked Marvel, com roupas executivas e uma máscara, que lutava contra o sabotador japonês Sakima e sua organização de espionagem.",
+    "options": [
+      "Grezzana",
+      "The Masked Marvel",
+      "Automeris harriamazonica",
+      "Susana de Roma"
+    ],
+    "correctAnswer": "The Masked Marvel"
+  },
+  {
+    "id": 19,
+    "clue": "Este/Esta elemento é uma comuna francesa na região administrativa da Pays de la Loire, no departamento de Maine-et-Loire. Estende-se por uma área de 19,55 km². Em 2010 a comuna tinha 13 354 habitantes.",
+    "options": [
+      "Cryptanthus maritimus",
+      "Susana de Roma",
+      "Estação Prospekt Mira (linha Kalujsko-Rijskaia)",
+      "Les Ponts-de-Cé"
+    ],
+    "correctAnswer": "Les Ponts-de-Cé"
+  },
+  {
+    "id": 20,
+    "clue": "Este/Esta elemento é um município da Polônia, na voivodia da Grande Polônia e no condado de Poznań. Estende-se por uma área de 7,15 km², com 10 387 habitantes, segundo os censos de 2016, com uma densidade de 1 452,7 hab/km².",
+    "options": [
+      "Vizinha Faladeira",
+      "Murowana Goślina",
+      "Samy Dana",
+      "Les Ponts-de-Cé"
+    ],
+    "correctAnswer": "Murowana Goślina"
+  }
+]
