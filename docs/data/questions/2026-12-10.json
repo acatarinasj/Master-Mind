@@ -1,0 +1,222 @@
+[
+  {
+    "id": 1,
+    "clue": "Este/Esta elemento é uma comuna francesa na região administrativa de Borgonha-Franco-Condado, no departamento de Nièvre. Estende-se por uma área de 1,41 km². Em 2010 a comuna tinha 219 habitantes.",
+    "options": [
+      "Saint-Laurent-l'Abbaye",
+      "Saíra-ouro",
+      "Ali Karimi",
+      "Ana Henriqueta da Baviera"
+    ],
+    "correctAnswer": "Saint-Laurent-l'Abbaye"
+  },
+  {
+    "id": 2,
+    "clue": "Este/Esta elemento é uma comuna italiana da região da Campania, província de Nápoles, com cerca de 8.577 habitantes. Estende-se por uma área de 11 km², tendo uma densidade populacional de 780 hab/km². Faz fronteira com Casamicciola Terme, Ischia, Serrara Fontana.",
+    "options": [
+      "Caracalpaques",
+      "Kavkazskij plennik",
+      "Eslováquia durante a Segunda Guerra Mundial",
+      "Barano d'Ischia"
+    ],
+    "correctAnswer": "Barano d'Ischia"
+  },
+  {
+    "id": 3,
+    "clue": "A Este/Esta elemento é uma espécie de anfisbena da ordem dos répteis escamados. Apesar da grande distribuição geográfica que esta espécie cobre, pouco se sabe sobre sua ecologia devido aos seus hábitos secretivos. Essa espécie tem uma dieta diversificada que varia de material vegetal a pequenos vertebrados.",
+    "options": [
+      "Mario Gila",
+      "Quilha (aves)",
+      "Zé Ricardo (treinador)",
+      "Cobra-de-duas-cabeças-grande"
+    ],
+    "correctAnswer": "Cobra-de-duas-cabeças-grande"
+  },
+  {
+    "id": 4,
+    "clue": "Este/Esta elemento Fuentes é um futebolista profissional espanhol que atua como zagueiro no Milan.",
+    "options": [
+      "Mario Gila",
+      "Elaphria venustula",
+      "Onthophagus paracentricornis",
+      "Jacques-Bénigne Bossuet"
+    ],
+    "correctAnswer": "Mario Gila"
+  },
+  {
+    "id": 5,
+    "clue": "Este/Esta elemento é um seriado estadunidense de 1920, gênero aventura, dirigido por George B. Seitz, em 10 capítulos, estrelado por Marguerite Courtot e George B. Seitz. Produzido pela George B.",
+    "options": [
+      "Lehaucourt",
+      "Pirate Gold",
+      "Taperuçu-velho",
+      "Kavkazskij plennik"
+    ],
+    "correctAnswer": "Pirate Gold"
+  },
+  {
+    "id": 6,
+    "clue": "Os Este/Esta elemento, ou Qaraqalpaqs, são um povo túrquico que vive sobretudo no Uzbequistão, na República Autónoma da Caracalpáquia ou Caracalpaquistão.",
+    "options": [
+      "Barano d'Ischia",
+      "Eslováquia durante a Segunda Guerra Mundial",
+      "Caracalpaques",
+      "Magali Noël"
+    ],
+    "correctAnswer": "Caracalpaques"
+  },
+  {
+    "id": 7,
+    "clue": "Este/Esta elemento é um filme de drama russo de 1996 dirigido e escrito por Sergei Bodrov. Foi indicado ao Oscar de melhor filme estrangeiro na edição de 1997, representando a Rússia.",
+    "options": [
+      "La Llagonne",
+      "Saint-Laurent-l'Abbaye",
+      "Kavkazskij plennik",
+      "Pirate Gold"
+    ],
+    "correctAnswer": "Kavkazskij plennik"
+  },
+  {
+    "id": 8,
+    "clue": "Este/Esta elemento Bernard Parmelin é um político e viticultor suíço que é membro do Conselho Federal desde 2016. Membro do Partido Popular Suíço (SVP/UDC), atualmente é o presidente da Suíça para 2026, tendo anteriormente exercido a presidência em 2021 e a vice-presidência em 2020 e 2025.",
+    "options": [
+      "Antipathes subpinnata",
+      "Santa Fé do Araguaia",
+      "Cerva e Limões",
+      "Guy Parmelin"
+    ],
+    "correctAnswer": "Guy Parmelin"
+  },
+  {
+    "id": 9,
+    "clue": "Este/Esta elemento Nöel é o nome artístico de Este/Esta elementole Guiffray, foi um actriz e cantora francesa, filha de pais franceses oriundos da Provença.",
+    "options": [
+      "Município de Adams (condado de Washington, Ohio)",
+      "Nothing Personal (filme)",
+      "Magali Noël",
+      "Caracalpaques"
+    ],
+    "correctAnswer": "Magali Noël"
+  },
+  {
+    "id": 10,
+    "clue": "Este/Esta elemento, oficialmente Município de Este/Esta elemento, por vezes chamada de Ancoragem é a maior cidade meridional e também a mais populosa do estado norte-americano do Alaska.",
+    "options": [
+      "Onthophagus paracentricornis",
+      "Anchorage (Alasca)",
+      "Corybas porphyrus",
+      "Saíra-ouro"
+    ],
+    "correctAnswer": "Anchorage (Alasca)"
+  },
+  {
+    "id": 11,
+    "clue": "Este/Esta elemento do esterno ou carena é o osso interno situado no peito das aves onde prendem-se os músculos que movem as asas, chamados de músculos peitorais, que tem forma de uma Este/Esta elemento de barco.",
+    "options": [
+      "Corybas porphyrus",
+      "Audiodescrição",
+      "Agrilus grouvellei",
+      "Quilha (aves)"
+    ],
+    "correctAnswer": "Quilha (aves)"
+  },
+  {
+    "id": 12,
+    "clue": "Este/Esta elemento é uma comuna francesa na região administrativa de Altos da França, no departamento de Aisne. Estende-se por uma área de 9,37 km², com (Haucourtois) 832 habitantes, segundo os censos de 1999, com uma densidade de 88 hab/km².",
+    "options": [
+      "Magali Noël",
+      "Lehaucourt",
+      "Audiodescrição",
+      "Anguillara Veneta"
+    ],
+    "correctAnswer": "Lehaucourt"
+  },
+  {
+    "id": 13,
+    "clue": "Este/Esta elemento é uma espécie de insetos lepidópteros, mais especificamente de traças, pertencente à família Noctuidae.",
+    "options": [
+      "Cerva e Limões",
+      "Corybas porphyrus",
+      "TV TEM Itapetininga",
+      "Elaphria venustula"
+    ],
+    "correctAnswer": "Elaphria venustula"
+  },
+  {
+    "id": 14,
+    "clue": "Esta é a Este/Esta elemento do Congresso Nacional. Inclui-se o nome civil dos parlamentares, o partido ao qual eram filiados na data da posse, sua unidade federativa de origem, bem como outras informações. Esta legislatura do Senado Federal durou de 1886 a 1889.",
+    "options": [
+      "Quilha (aves)",
+      "Ali Karimi",
+      "The Trip to Bountiful",
+      "Lista de senadores do Brasil da 20.ª legislatura"
+    ],
+    "correctAnswer": "Lista de senadores do Brasil da 20.ª legislatura"
+  },
+  {
+    "id": 15,
+    "clue": "Este/Esta elemento é um filme norte-americano de 1985, do gênero drama, dirigido por Peter Masterson e estrelado por Geraldine Page e John Heard.",
+    "options": [
+      "Mario Gila",
+      "Quilha (aves)",
+      "The Trip to Bountiful",
+      "Barano d'Ischia"
+    ],
+    "correctAnswer": "The Trip to Bountiful"
+  },
+  {
+    "id": 16,
+    "clue": "Este/Esta elemento é uma faixa narrativa adicional para pessoas com deficiência visual, intelectual, dislexia e idosos, consumidores de meios de comunicação visual, onde se incluem a televisão, o cinema, a dança, a ópera e as artes visuais.",
+    "options": [
+      "Cerva e Limões",
+      "Pirate Gold",
+      "Anchorage (Alasca)",
+      "Audiodescrição"
+    ],
+    "correctAnswer": "Audiodescrição"
+  },
+  {
+    "id": 17,
+    "clue": "Mohammad Este/Esta elemento Pashaki - Persa: محمد علی کریمی, é um treinador ex-futebolista iraniano que atuava como meia. Seu ultimo clube foi o Tractor Sazi.",
+    "options": [
+      "Jacques-Bénigne Bossuet",
+      "Mario Gila",
+      "Ana Henriqueta da Baviera",
+      "Ali Karimi"
+    ],
+    "correctAnswer": "Ali Karimi"
+  },
+  {
+    "id": 18,
+    "clue": "Este/Esta elemento é uma espécie de orquídea pertencente à subtribo Acianthinae, originária da Nova Guiné. São plantas pequenas e delicadas, anuais, de flores discretas que escondem-se em meio às folhagens, de modo que pouco são vistas na natureza.",
+    "options": [
+      "Corybas porphyrus",
+      "Eslováquia durante a Segunda Guerra Mundial",
+      "Taperuçu-velho",
+      "Jacques-Bénigne Bossuet"
+    ],
+    "correctAnswer": "Corybas porphyrus"
+  },
+  {
+    "id": 19,
+    "clue": "Este/Esta elemento Personal é um filme irlando-neerlandês de 2009 escrito e dirigido por Urszula Antoniak e estrelado por Lotte Verbeek no papel principal.",
+    "options": [
+      "Elaphria venustula",
+      "Eslováquia durante a Segunda Guerra Mundial",
+      "Taperuçu-velho",
+      "Nothing Personal (filme)"
+    ],
+    "correctAnswer": "Nothing Personal (filme)"
+  },
+  {
+    "id": 20,
+    "clue": "Este/Esta elemento é uma espécie de inseto do género Este/Esta elemento, família Scarabaeidae, ordem Coleoptera.",
+    "options": [
+      "Onthophagus paracentricornis",
+      "Magali Noël",
+      "Cobra-de-duas-cabeças-grande",
+      "Quilha (aves)"
+    ],
+    "correctAnswer": "Onthophagus paracentricornis"
+  }
+]
