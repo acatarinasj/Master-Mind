@@ -1,0 +1,222 @@
+[
+  {
+    "id": 1,
+    "clue": "Este/Esta elemento é um palácio barroco localizado no número 51 da Via del Babuino, no rione Campo Marzio de Roma.",
+    "options": [
+      "Rabana-Merculi",
+      "Arsínoe II",
+      "Uvas de mesa",
+      "Palazzo Boncompagni Cerasi"
+    ],
+    "correctAnswer": "Palazzo Boncompagni Cerasi"
+  },
+  {
+    "id": 2,
+    "clue": "Este/Esta elemento é uma espécie de gramínea do gênero Este/Esta elemento, pertencente à família Poaceae.",
+    "options": [
+      "Reichsgau Wien",
+      "Granges-sur-Aube",
+      "Agrostis tenuis",
+      "Caminhantes Brancos"
+    ],
+    "correctAnswer": "Agrostis tenuis"
+  },
+  {
+    "id": 3,
+    "clue": "Este/Esta elemento é uma estrela na direção da Leo. Possui uma ascensão reta de 10h 46m 25.35s e uma declinação de +14° 11′ 41.3″. Sua magnitude aparente é igual a 5.49. Considerando sua distância de 287 anos-luz em relação à Terra, sua magnitude absoluta é igual a 0.76. Pertence à classe espectral G4III:.",
+    "options": [
+      "NGC 6460",
+      "Arma branca",
+      "Uvas de mesa",
+      "52 Leonis"
+    ],
+    "correctAnswer": "52 Leonis"
+  },
+  {
+    "id": 4,
+    "clue": "Este/Esta elemento é uma vila localizada no condado de Worcester no estado estadounidense de Massachusetts. No Censo de 2010 tinha uma população de 10.970 habitantes e uma densidade populacional de 171,97 pessoas por km².",
+    "options": [
+      "Lisa Marie Presley",
+      "Leicester (Massachusetts)",
+      "Arsínoe II",
+      "Pete Quaife"
+    ],
+    "correctAnswer": "Leicester (Massachusetts)"
+  },
+  {
+    "id": 5,
+    "clue": "Este/Esta elemento é o composto químico com a fórmula C2H4(NH2)2. Este líquido incolor com um cheiro similar ao de amônia é uma amina fortemente básica. É um bloco de construção largamente utilizado em síntese química, com aproximadamente 500.000 toneladas produzidas em 1998.",
+    "options": [
+      "Pete Quaife",
+      "Centro Universitário UniFTC",
+      "Jonathan Rodríguez",
+      "Etilenodiamina"
+    ],
+    "correctAnswer": "Etilenodiamina"
+  },
+  {
+    "id": 6,
+    "clue": "O Este/Esta elemento ou transistor é um dispositivo semicondutor usado para amplificar ou comutar sinais eletrônicos e potência elétrica. É composto de material semicondutor com pelo menos três terminais para conexão a um circuito externo.",
+    "options": [
+      "NGC 6460",
+      "Arsínoe II",
+      "Alchemilla austroitalica",
+      "Transístor"
+    ],
+    "correctAnswer": "Transístor"
+  },
+  {
+    "id": 7,
+    "clue": "Este/Esta elemento foi uma cantora, compositora, instrumentista e filantropa norte-americana. Era a única filha do cantor Elvis Presley e mãe da atriz Riley Keough.",
+    "options": [
+      "Lisa Marie Presley",
+      "Saint-Priest-les-Fougères",
+      "Arma branca",
+      "Igreja Matriz de São Martinho de Candoso"
+    ],
+    "correctAnswer": "Lisa Marie Presley"
+  },
+  {
+    "id": 8,
+    "clue": "Plantas carnívoras ou plantas insetívoras são plantas que possuem a capacidade de atrair pequenos animais, incluindo insetos, aracnídeos e até mesmo anfíbios, répteis e aves, capturar, digerir e utilizar os nutrientes de suas presas.",
+    "options": [
+      "Agrostis tenuis",
+      "Planta carnívora",
+      "Leicester (Massachusetts)",
+      "Etilenodiamina"
+    ],
+    "correctAnswer": "Planta carnívora"
+  },
+  {
+    "id": 9,
+    "clue": "Este/Esta elemento (Rabana-Merquly) é um conjunto de sítios arqueológicos na província de Suleimânia, região do Curdistão, Iraque. Consiste em pelo menos dois assentamentos fortificados separados, Rabana e Merculi, e pelo menos dois relevos rochosos, provavelmente todos datando do período Parta Médio (c. 50–150).",
+    "options": [
+      "Saint-Priest-les-Fougères",
+      "Rabana-Merculi",
+      "Arma branca",
+      "Scinax caldarum"
+    ],
+    "correctAnswer": "Rabana-Merculi"
+  },
+  {
+    "id": 10,
+    "clue": "Este/Esta elemento é uma espécie de anfíbio da família Hylidae. Endêmica do Brasil, onde pode ser encontrada na Serra do Espinhaço no estado de Minas Gerais.",
+    "options": [
+      "Rhipidoglossum pulchellum",
+      "Scinax caldarum",
+      "Leicester (Massachusetts)",
+      "Planta carnívora"
+    ],
+    "correctAnswer": "Scinax caldarum"
+  },
+  {
+    "id": 11,
+    "clue": "\"Este/Esta elemento\" é uma canção da artista musical inglesa Adele, contida em seu terceiro álbum de estúdio, 25 (2015). Foi composta pela própria em conjunto com Max Martin e Shellback, que encarregaram-se de sua produção.",
+    "options": [
+      "Jonathan Rodríguez",
+      "Igreja Matriz de São Martinho de Candoso",
+      "Etilenodiamina",
+      "Send My Love (To Your New Lover)"
+    ],
+    "correctAnswer": "Send My Love (To Your New Lover)"
+  },
+  {
+    "id": 12,
+    "clue": "Este/Esta elemento foi uma rainha da Trácia e depois co-governante do Egito com seu irmão e marido Ptolomeu II Filadelfo.",
+    "options": [
+      "Arsínoe II",
+      "Malå (comuna)",
+      "Uvas de mesa",
+      "Ipimorpha subtusa"
+    ],
+    "correctAnswer": "Arsínoe II"
+  },
+  {
+    "id": 13,
+    "clue": "Este/Esta elemento é um filme de drama japonês de 1935 escrito e dirigido por Mikio Naruse.",
+    "options": [
+      "Jonathan Rodríguez",
+      "Uwasa no musume",
+      "Arma branca",
+      "Lain"
+    ],
+    "correctAnswer": "Uwasa no musume"
+  },
+  {
+    "id": 14,
+    "clue": "Este/Esta elemento é uma comuna francesa na região administrativa da Nova Aquitânia, no departamento Dordonha. Estende-se por uma área de 21,1 km². Em 2010 a comuna tinha 386 habitantes.",
+    "options": [
+      "Malå (comuna)",
+      "Saint-Priest-les-Fougères",
+      "Transístor",
+      "Scinax caldarum"
+    ],
+    "correctAnswer": "Saint-Priest-les-Fougères"
+  },
+  {
+    "id": 15,
+    "clue": "O Este/Esta elemento Viena foi uma divisão administrativa da Alemanha Nazista com sede em Viena, Áustria. Existiu entre 1938 e 1945. Partes da Baixa Áustria foram anexadas para estabelecer a Grande Viena, que então se tornou a maior cidade da Alemanha Nazista em área.",
+    "options": [
+      "Reichsgau Wien",
+      "NGC 7290",
+      "Jonathan Rodríguez",
+      "Etilenodiamina"
+    ],
+    "correctAnswer": "Reichsgau Wien"
+  },
+  {
+    "id": 16,
+    "clue": "Este/Esta elemento é uma espécie de orquídea, família Orchidaceae, que existe em oito países do centro e leste da África tropical. Trata-se de planta epífita, monopodial com caule que mede menos de doze centímetros de comprimento; cujas pequenas flores tem um igualmente pequeno nectário sob o labelo.",
+    "options": [
+      "Rhipidoglossum pulchellum",
+      "Saint-Priest-les-Fougères",
+      "52 Leonis",
+      "Alchemilla austroitalica"
+    ],
+    "correctAnswer": "Rhipidoglossum pulchellum"
+  },
+  {
+    "id": 17,
+    "clue": "Este/Esta elemento é uma galáxia espiral (Sc) localizada na direcção da constelação de Ursa Major. Possui uma declinação de +72° 58' 36\" e uma ascensão recta de 8 horas, 42 minutos e 47,6 segundos.",
+    "options": [
+      "52 Leonis",
+      "NGC 2614",
+      "Leicester (Massachusetts)",
+      "Uvas de mesa"
+    ],
+    "correctAnswer": "NGC 2614"
+  },
+  {
+    "id": 18,
+    "clue": "Este/Esta elemento é uma espécie de rosácea do gênero Este/Esta elemento, pertencente à família Rosaceae.",
+    "options": [
+      "Lisa Marie Presley",
+      "Póvoa de Atalaia",
+      "Ipimorpha subtusa",
+      "Alchemilla austroitalica"
+    ],
+    "correctAnswer": "Alchemilla austroitalica"
+  },
+  {
+    "id": 19,
+    "clue": "Este/Esta elemento é uma espécie de rosácea do gênero Este/Esta elemento, pertencente à família Rosaceae.",
+    "options": [
+      "Alchemilla austroitalica",
+      "Alchemilla othmarii",
+      "Ipimorpha subtusa",
+      "NGC 7290"
+    ],
+    "correctAnswer": "Alchemilla othmarii"
+  },
+  {
+    "id": 20,
+    "clue": "Este/Esta elemento foi um ciclista de estrada profissional francês que representou França nos Jogos Olímpicos de Verão de 1984 em Los Angeles, onde terminou em sexto lugar na corrida de 100 km contrarrelógio por equipes.",
+    "options": [
+      "Philippe Bouvatier",
+      "Transístor",
+      "Palazzo Boncompagni Cerasi",
+      "Caminhantes Brancos"
+    ],
+    "correctAnswer": "Philippe Bouvatier"
+  }
+]
