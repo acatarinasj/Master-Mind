@@ -1,0 +1,222 @@
+[
+  {
+    "id": 1,
+    "clue": "Este/Esta elemento é uma espécie de leguminosa do gênero Este/Esta elemento, pertencente à família Fabaceae.",
+    "options": [
+      "NGC 531",
+      "Vachellia californica",
+      "Sarniguet",
+      "NGC 4741"
+    ],
+    "correctAnswer": "Vachellia californica"
+  },
+  {
+    "id": 2,
+    "clue": "Este/Esta elemento é uma espécie de planta do gênero Este/Esta elemento e da família Bromeliaceae. Diferencia-se de Este/Esta elemento seideliana principalmente pela largura e cor da lâmina foliar, largura das sépalas e cor da pétala.",
+    "options": [
+      "Neoregelia pascoaliana",
+      "Casa Ferreirinha",
+      "Luís Gonzaga Gomes",
+      "Borkhausenia minutella"
+    ],
+    "correctAnswer": "Neoregelia pascoaliana"
+  },
+  {
+    "id": 3,
+    "clue": "Este/Esta elemento é uma espécie de gastrópode do gênero Este/Esta elemento, pertencente a família Turridae.",
+    "options": [
+      "Ancy-le-Franc",
+      "Borkhausenia minutella",
+      "Gemmula mystica",
+      "Arez e Amieira do Tejo"
+    ],
+    "correctAnswer": "Gemmula mystica"
+  },
+  {
+    "id": 4,
+    "clue": "Este/Esta elemento é uma espécie de inseto do gênero Este/Esta elemento, pertencente à família Formicidae.",
+    "options": [
+      "Sarniguet",
+      "Brachymyrmex cavernicola",
+      "Gaivina-de-faces-brancas",
+      "29 Cygni"
+    ],
+    "correctAnswer": "Brachymyrmex cavernicola"
+  },
+  {
+    "id": 5,
+    "clue": "Este/Esta elemento é uma comuna da Suécia localizada no condado de Gotalândia Oriental. Sua capital é a cidade de Este/Esta elemento. Possui 734 quilômetros quadrados. Segundo o censo de 2018, havia 7 956 habitantes.",
+    "options": [
+      "Arez e Amieira do Tejo",
+      "Derailed (2005)",
+      "Valdemarsvik (comuna)",
+      "Veyrières (Cantal)"
+    ],
+    "correctAnswer": "Valdemarsvik (comuna)"
+  },
+  {
+    "id": 6,
+    "clue": "Este/Esta elemento OIH foi um escritor, sinólogo, tradutor, filólogo, historiador, musicólogo e professor macaense.",
+    "options": [
+      "Luís Gonzaga Gomes",
+      "Casa Ferreirinha",
+      "Derailed (2005)",
+      "Borkhausenia minutella"
+    ],
+    "correctAnswer": "Luís Gonzaga Gomes"
+  },
+  {
+    "id": 7,
+    "clue": "A Este/Esta elemento é uma das produtoras de vinho mais reconhecidas de Portugal. A empresa foi gerida por Fernando Kelly de Aguiar Nicolau de Almeida até passar esse compromisso para o seu filho Fernando Pais Nicolau de Almeida.",
+    "options": [
+      "Mangelia perattenuata",
+      "Casa Ferreirinha",
+      "29 Cygni",
+      "Antiga Unidade Sampaio Viana da Febem e Área Verde"
+    ],
+    "correctAnswer": "Casa Ferreirinha"
+  },
+  {
+    "id": 8,
+    "clue": "Este/Esta elemento é uma comuna francesa na região administrativa de Occitânia, no departamento dos Altos Pirenéus. Estende-se por uma área de 2,07 km². Em 2010 a comuna tinha 261 habitantes.",
+    "options": [
+      "Archamps",
+      "Sarniguet",
+      "Andruw Jones",
+      "29 Cygni"
+    ],
+    "correctAnswer": "Sarniguet"
+  },
+  {
+    "id": 9,
+    "clue": "Este/Esta elemento é uma galáxia espiral (Sc) localizada na direcção da constelação de Canes Venatici. Possui uma declinação de +47° 40' 18\" e uma ascensão recta de 12 horas, 50 minutos e 59,4 segundos.",
+    "options": [
+      "NGC 4741",
+      "Mehis Heinsaar",
+      "Jorge Frederico da Prússia",
+      "Ataxia"
+    ],
+    "correctAnswer": "NGC 4741"
+  },
+  {
+    "id": 10,
+    "clue": "Este/Esta elemento é uma estrela na direção da Cygnus. Possui uma ascensão reta de 20h 14m 31.98s e uma declinação de +36° 48′ 22.1″. Sua magnitude aparente é igual a 4.93. Considerando sua distância de 134 anos-luz em relação à Terra, sua magnitude absoluta é igual a 1.86. Pertence à classe espectral A2V.",
+    "options": [
+      "29 Cygni",
+      "Luís Gonzaga Gomes",
+      "OceanGate Titan",
+      "Antiga Unidade Sampaio Viana da Febem e Área Verde"
+    ],
+    "correctAnswer": "29 Cygni"
+  },
+  {
+    "id": 11,
+    "clue": "Este/Esta elemento é uma comuna francesa na região administrativa de Auvérnia-Ródano-Alpes, no departamento de Cantal. Estende-se por uma área de 13,6 km². Em 2010 a comuna tinha 118 habitantes.",
+    "options": [
+      "Veyrières (Cantal)",
+      "Sarniguet",
+      "Gemmula mystica",
+      "Antiga Unidade Sampaio Viana da Febem e Área Verde"
+    ],
+    "correctAnswer": "Veyrières (Cantal)"
+  },
+  {
+    "id": 12,
+    "clue": "Este/Esta elemento é uma comuna francesa na região administrativa da Nova Aquitânia, no departamento dos Pirenéus Atlânticos. Estende-se por uma área de 8,4 km². Em 2010 a comuna tinha 552 habitantes.",
+    "options": [
+      "Abos",
+      "Borkhausenia minutella",
+      "Andruw Jones",
+      "Neoregelia pascoaliana"
+    ],
+    "correctAnswer": "Abos"
+  },
+  {
+    "id": 13,
+    "clue": "Este/Esta elemento, ou distaxia, é um transtorno neurológico caracterizado pela falta de coordenação de movimentos musculares voluntários e de equilíbrio. É normalmente associada a uma degeneração ou bloqueio de áreas específicas do cérebro e cerebelo.",
+    "options": [
+      "Ataxia",
+      "Jászfényszaru",
+      "NGC 4741",
+      "Arez e Amieira do Tejo"
+    ],
+    "correctAnswer": "Ataxia"
+  },
+  {
+    "id": 14,
+    "clue": "Este/Esta elemento Frederico Fernando Príncipe da Prússia nascido em 10 de junho de 1976, é o atual chefe da casa de Hohenzollern e pretendente ao trono do Império Alemão e do Reino da Prússia desde 26 de setembro de 1994.",
+    "options": [
+      "Neoregelia pascoaliana",
+      "Sarniguet",
+      "Jorge Frederico da Prússia",
+      "Abos"
+    ],
+    "correctAnswer": "Jorge Frederico da Prússia"
+  },
+  {
+    "id": 15,
+    "clue": "Este/Esta elemento é um filme anglo-norte-americano, de género suspense, lançado em 2005, baseado no romance de mesmo nome de James Siegel. O filme é dirigido por Mikael Håfström e estrelado por Clive Owen, Jennifer Aniston, Vincent Cassel, Giancarlo Esposito, David Morrissey, RZA e Xzibit.",
+    "options": [
+      "NGC 4741",
+      "Derailed (2005)",
+      "Mangelia perattenuata",
+      "Luís Gonzaga Gomes"
+    ],
+    "correctAnswer": "Derailed (2005)"
+  },
+  {
+    "id": 16,
+    "clue": "Este/Esta elemento, popularmente chamada de Tiúba ou Uruçu-cinzenta, é uma abelha sem ferrão da família Apidae, pertencente à tribo Meliponini.",
+    "options": [
+      "Mangelia perattenuata",
+      "Gaivina-de-faces-brancas",
+      "Kolbeinsey",
+      "Melipona fasciculata"
+    ],
+    "correctAnswer": "Melipona fasciculata"
+  },
+  {
+    "id": 17,
+    "clue": "Este/Esta elemento é uma cidade da Hungria, situada no condado de Jász-Nagykun-Szolnok. Tem 76,16 km² de área e sua população em 2019 foi estimada em 5.757 habitantes.",
+    "options": [
+      "Jászfényszaru",
+      "Rio Mau e Arcos",
+      "Andruw Jones",
+      "Valdemarsvik (comuna)"
+    ],
+    "correctAnswer": "Jászfényszaru"
+  },
+  {
+    "id": 18,
+    "clue": "A Este/Esta elemento ou gaivina-dos-pauis é uma ave da família Laridae que frequenta sobretudo zonas de água doce.",
+    "options": [
+      "Neoregelia pascoaliana",
+      "Gaivina-de-faces-brancas",
+      "Aliturus fusculus",
+      "Valdemarsvik (comuna)"
+    ],
+    "correctAnswer": "Gaivina-de-faces-brancas"
+  },
+  {
+    "id": 19,
+    "clue": "Este/Esta elemento é uma espécie de orquídea, família Orchidaceae, endêmica do sudoeste da Austrália, onde cresce isolada em grupos pequenos, ou grandes colônias, em bosques, áreas reflorestadas, ou de vegetação arbustiva e afloramentos de granito, em áreas de solo bem drenado mas ocasionalmente nas areias ao redor de…",
+    "options": [
+      "Célula vero",
+      "Caladenia polychroma",
+      "Melipona fasciculata",
+      "Arez e Amieira do Tejo"
+    ],
+    "correctAnswer": "Caladenia polychroma"
+  },
+  {
+    "id": 20,
+    "clue": "Este/Esta elemento é uma pequena ilha vulcânica 105 km ao largo da costa norte da Islândia, 4 km a norte-noroeste da ilha Grímsey. A ilha é o ponto mais a norte da Islândia e fica a norte do Círculo Polar Ártico. É uma plataforma de basalto, desprovida de vegetação, sujeita a rápida erosão pelas ondas.",
+    "options": [
+      "Kolbeinsey",
+      "Aliturus fusculus",
+      "Rio Mau e Arcos",
+      "Caladenia polychroma"
+    ],
+    "correctAnswer": "Kolbeinsey"
+  }
+]
